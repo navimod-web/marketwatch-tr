@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T06:00:21.356814",
-  "update_time": "2026-12-07 06:00",
+  "generated_at": "2026-12-08T06:00:21.922061",
+  "update_time": "2026-12-08 06:00",
   "stock_count": 44,
   "ratio_count": 4,
   "regime": {
     "overall": "CAUTION",
     "riskScore": 1,
-    "volatility": 22.416381507033183,
+    "volatility": 21.695535945963936,
     "signals": {
       "BREADTH": {
         "value": "2/8 POSITIVE",
@@ -15,9 +15,9 @@
         "total": 8
       },
       "VOLATILITY": {
-        "value": "LOW 22.4%",
+        "value": "LOW 21.7%",
         "score": 1,
-        "level": 22.416381507033183,
+        "level": 21.695535945963936,
         "change": 0
       }
     },
@@ -33,20 +33,20 @@
       "name": "BIST 100 Level",
       "category": "Market",
       "values": {
-        "1W": 10922.5,
-        "2W": 10922.5,
-        "1M": 10922.5,
-        "3M": 10922.5,
-        "6M": 10922.5,
-        "12M": 10922.5
+        "1W": 10692.4004,
+        "2W": 10692.4004,
+        "1M": 10692.4004,
+        "3M": 10692.4004,
+        "6M": 10692.4004,
+        "12M": 10692.4004
       },
       "changes": {
-        "1W": -0.2,
-        "2W": -1.64,
-        "1M": -4.88,
-        "3M": -24.18,
-        "6M": -20.53,
-        "12M": 0.04
+        "1W": -4.02,
+        "2W": -2.49,
+        "1M": -8.71,
+        "3M": -26.29,
+        "6M": -22.2,
+        "12M": -2.86
       }
     },
     {
@@ -54,20 +54,20 @@
       "name": "Banking / BIST 100",
       "category": "Sector",
       "values": {
-        "1W": 0.0128,
-        "2W": 0.0128,
-        "1M": 0.0128,
-        "3M": 0.0128,
-        "6M": 0.0128,
-        "12M": 0.0128
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -0.3,
-        "2W": -2.66,
-        "1M": 1.63,
-        "3M": 35.28,
-        "6M": 36.93,
-        "12M": 5.59
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -75,20 +75,20 @@
       "name": "Industry / BIST 100",
       "category": "Sector",
       "values": {
-        "1W": 0.0028,
-        "2W": 0.0028,
-        "1M": 0.0028,
-        "3M": 0.0028,
-        "6M": 0.0028,
-        "12M": 0.0028
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": -7.22,
-        "2W": 1.67,
-        "1M": 2.35,
-        "3M": -0.09,
-        "6M": -1.52,
-        "12M": 28.85
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     },
     {
@@ -96,20 +96,20 @@
       "name": "Transport / BIST 100",
       "category": "Sector",
       "values": {
-        "1W": 0.029,
-        "2W": 0.029,
-        "1M": 0.029,
-        "3M": 0.029,
-        "6M": 0.029,
-        "12M": 0.029
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       },
       "changes": {
-        "1W": 0.76,
-        "2W": 0.48,
-        "1M": 11.45,
-        "3M": 37.18,
-        "6M": 35.1,
-        "12M": 17.46
+        "1W": null,
+        "2W": null,
+        "1M": null,
+        "3M": null,
+        "6M": null,
+        "12M": null
       }
     }
   ],
@@ -120,58 +120,58 @@
       "Category": "Index",
       "SubCategory": "Main",
       "1W": {
-        "RETURN": -0.32,
-        "TREND": -24.66,
-        "ACCELERATION": -419.22,
-        "QUALITY": 0.049,
-        "SHARPE": -0.68,
-        "SORTINO": -0.66,
-        "STABILITY": -6.31
+        "RETURN": -2.3,
+        "TREND": -75.46,
+        "ACCELERATION": -381.8,
+        "QUALITY": 0.515,
+        "SHARPE": -4.53,
+        "SORTINO": -6.62,
+        "STABILITY": -10
       },
       "2W": {
-        "RETURN": -1.7,
-        "TREND": -1.94,
-        "ACCELERATION": 262.89,
-        "QUALITY": 0.0,
-        "SHARPE": -1.6,
-        "SORTINO": -2.1,
-        "STABILITY": -9.79
+        "RETURN": -3.53,
+        "TREND": -7.74,
+        "ACCELERATION": -19.86,
+        "QUALITY": 0.005,
+        "SHARPE": -3.24,
+        "SORTINO": -5.34,
+        "STABILITY": -10
       },
       "1M": {
-        "RETURN": -2.7,
-        "TREND": -60.43,
-        "ACCELERATION": -36.42,
-        "QUALITY": 0.532,
-        "SHARPE": -1.33,
-        "SORTINO": -1.88,
-        "STABILITY": -3.05
+        "RETURN": -5.9,
+        "TREND": -66.37,
+        "ACCELERATION": 48.42,
+        "QUALITY": 0.662,
+        "SHARPE": -3.04,
+        "SORTINO": -4.42,
+        "STABILITY": -7.05
       },
       "3M": {
-        "RETURN": -18.0,
-        "TREND": -57.14,
-        "ACCELERATION": 120.36,
-        "QUALITY": 0.778,
-        "SHARPE": -2.48,
-        "SORTINO": -3.82,
-        "STABILITY": -3.32
+        "RETURN": -21.38,
+        "TREND": -56.84,
+        "ACCELERATION": 120.52,
+        "QUALITY": 0.776,
+        "SHARPE": -3.07,
+        "SORTINO": -4.74,
+        "STABILITY": -4.07
       },
       "6M": {
-        "RETURN": -12.13,
-        "TREND": -30.99,
-        "ACCELERATION": -79.17,
-        "QUALITY": 0.6,
-        "SHARPE": -0.86,
-        "SORTINO": -1.34,
-        "STABILITY": -1.0
+        "RETURN": -14.06,
+        "TREND": -31.88,
+        "ACCELERATION": -78.16,
+        "QUALITY": 0.622,
+        "SHARPE": -1.02,
+        "SORTINO": -1.61,
+        "STABILITY": -1.19
       },
       "12M": {
-        "RETURN": 13.04,
-        "TREND": 12.49,
-        "ACCELERATION": -99.72,
-        "QUALITY": 0.134,
-        "SHARPE": 0.6,
-        "SORTINO": 0.96,
-        "STABILITY": 0.69
+        "RETURN": 11.94,
+        "TREND": 11.61,
+        "ACCELERATION": -99.8,
+        "QUALITY": 0.119,
+        "SHARPE": 0.56,
+        "SORTINO": 0.9,
+        "STABILITY": 0.65
       },
       "QuantScore": null
     },
@@ -181,58 +181,58 @@
       "Category": "Index",
       "SubCategory": "Main",
       "1W": {
-        "RETURN": -0.5,
-        "TREND": -26.86,
-        "ACCELERATION": -398.14,
-        "QUALITY": 0.061,
-        "SHARPE": -1.08,
-        "SORTINO": -1.51,
+        "RETURN": -2.31,
+        "TREND": -75.61,
+        "ACCELERATION": -414.57,
+        "QUALITY": 0.496,
+        "SHARPE": -4.42,
+        "SORTINO": -7.16,
         "STABILITY": -10
       },
       "2W": {
-        "RETURN": -1.88,
-        "TREND": -6.04,
-        "ACCELERATION": 251.57,
-        "QUALITY": 0.003,
-        "SHARPE": -1.8,
-        "SORTINO": -2.63,
+        "RETURN": -3.71,
+        "TREND": -12.57,
+        "ACCELERATION": -31.21,
+        "QUALITY": 0.013,
+        "SHARPE": -3.44,
+        "SORTINO": -5.61,
         "STABILITY": -10
       },
       "1M": {
-        "RETURN": -3.62,
-        "TREND": -63.35,
-        "ACCELERATION": -19.96,
-        "QUALITY": 0.597,
-        "SHARPE": -1.86,
-        "SORTINO": -2.82,
-        "STABILITY": -4.17
+        "RETURN": -6.88,
+        "TREND": -68.42,
+        "ACCELERATION": 57.53,
+        "QUALITY": 0.705,
+        "SHARPE": -3.64,
+        "SORTINO": -5.58,
+        "STABILITY": -8.27
       },
       "3M": {
-        "RETURN": -22.82,
-        "TREND": -64.39,
-        "ACCELERATION": 155.38,
-        "QUALITY": 0.795,
-        "SHARPE": -3.44,
-        "SORTINO": -5.22,
-        "STABILITY": -3.74
+        "RETURN": -25.77,
+        "TREND": -63.71,
+        "ACCELERATION": 152.53,
+        "QUALITY": 0.79,
+        "SHARPE": -4.0,
+        "SORTINO": -6.12,
+        "STABILITY": -4.33
       },
       "6M": {
-        "RETURN": -20.52,
-        "TREND": -46.2,
-        "ACCELERATION": -99.79,
-        "QUALITY": 0.772,
-        "SHARPE": -1.74,
-        "SORTINO": -2.58,
-        "STABILITY": -1.52
+        "RETURN": -22.21,
+        "TREND": -46.92,
+        "ACCELERATION": -96.84,
+        "QUALITY": 0.785,
+        "SHARPE": -1.91,
+        "SORTINO": -2.84,
+        "STABILITY": -1.68
       },
       "12M": {
-        "RETURN": -1.81,
-        "TREND": -2.79,
-        "ACCELERATION": -110.57,
-        "QUALITY": 0.007,
-        "SHARPE": 0.05,
-        "SORTINO": 0.08,
-        "STABILITY": 0.04
+        "RETURN": -3.12,
+        "TREND": -3.61,
+        "ACCELERATION": -110.77,
+        "QUALITY": 0.012,
+        "SHARPE": -0.0,
+        "SORTINO": -0.0,
+        "STABILITY": -0.0
       },
       "QuantScore": null
     },
